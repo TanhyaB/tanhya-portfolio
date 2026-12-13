@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selling courses to people, not products · Tanhya Bascombe</title>
+  <meta name="description" content="Case study: turning AAT's product-led course journey into an audience-led one with a direct route to the store.">
+  <!-- Sets light or dark before the page draws, so there's no flash. Light is the default;
+       on a first visit we follow the visitor's system setting. -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+      if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="nav__name" href="index.html">Tanhya Bascombe</a>
+      <div class="nav__right">
+        <ul class="nav__links" id="site-menu">
+          <li><a href="index.html#work" aria-current="page">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="images/Tanhya_Bascombe_CV.pdf">CV</a></li>
+          <li><a class="nav__cta" href="#contact">Get in touch</a></li>
+        </ul>
+        <button class="theme-switch" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+            <span class="theme-switch__ring" aria-hidden="true"></span>
+            <span class="theme-switch__knob" aria-hidden="true">
+              <svg class="icon-sun" viewBox="0 0 16 16"><circle cx="8" cy="8" r="4.5" fill="currentColor"/></svg>
+              <svg class="icon-moon" viewBox="0 0 16 16"><path d="M10.6 1.8a6.4 6.4 0 1 0 3.6 9.6A5.2 5.2 0 0 1 10.6 1.8z" fill="currentColor"/></svg>
+            </span>
+          </button>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="wrap cs-hero" aria-labelledby="cs-title">
+      <div class="cs-hero__title" data-stagger>
+        <a class="text-link back-link reveal" href="index.html#work">&larr; All work</a>
+        <p class="eyebrow reveal">Case study &middot; AAT commercial training &middot; Live</p>
+        <h1 class="t-h1 reveal" id="cs-title">Selling courses to people, not products</h1>
+        <p class="body-lg reveal">How do you sell training to people who don't know your product names? I helped turn a product-led journey, where buying meant a form, an email and a wait, into an audience-led one that goes straight to the store.</p>
+      </div>
+      <aside class="panel thread-card reveal" aria-labelledby="thread-title">
+        <h2 class="eyebrow" id="thread-title">The thread in 30 seconds</h2>
+        <ol>
+          <li><span class="thread-card__num" aria-hidden="true">1</span><div><p class="label">The data</p><p>Courses sat under product names, and buying meant a form and a wait.</p></div></li>
+          <li><span class="thread-card__num" aria-hidden="true">2</span><div><p class="label">The people</p><p>A workshop with marketing regrouped everything around who is buying.</p></div></li>
+          <li><span class="thread-card__num" aria-hidden="true">3</span><div><p class="label">The decision</p><p>One landing page routes you, then every course links straight to the store.</p></div></li>
+          <li><span class="thread-card__num" aria-hidden="true">4</span><div><p class="label">The constraint</p><p>No dev time for new components, so I kept the flow and swapped the parts.</p></div></li>
+          <li><span class="thread-card__num" aria-hidden="true">5</span><div><p class="label">The outcome</p><p>Five pages live. You can now buy without a form first.</p></div></li>
+        </ol>
+      </aside>
+    </section>
+
+    <div class="strip draw" aria-hidden="true"></div>
+
+    <!-- ===== Key facts ===== -->
+    <section class="facts" aria-label="Key facts">
+      <dl class="wrap facts__grid" data-stagger>
+        <div class="fact reveal"><dt class="fact__num">&pound;560k</dt><dd><p>commercial training income target for FY26/27</p></dd></div>
+        <div class="fact reveal"><dt class="fact__num">5 pages</dt><dd><p>live, three of them designed by me</p></dd></div>
+        <div class="fact reveal"><dt class="fact__num">3 routes</dt><dd><p>by audience, instead of by product name</p></dd></div>
+        <div class="fact reveal"><dt class="fact__num">0 forms</dt><dd><p>to fill in before you can buy. A shorter enquiry form is still there, but optional.</p></dd></div>
+      </dl>
+    </section>
+
+    <!-- ===== Before and after journey (dark band) ===== -->
+    <section class="band-dark theme-dark" aria-labelledby="journey-title">
+      <div class="wrap journey">
+        <div class="journey__head">
+          <div class="reveal">
+            <p class="eyebrow">The journey, before and after</p>
+            <h2 class="t-h1" id="journey-title">From a form and a wait to a direct route</h2>
+          </div>
+          <div class="video-slot" role="img" aria-label="Placeholder for a 60-second video intro (coming soon)">
+            <span class="resist-dots" aria-hidden="true"></span>
+            <div class="video-slot__row" aria-hidden="true">
+              <span class="video-slot__play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg></span>
+              <span>
+                <span class="video-slot__title" style="display:block">Watch the 60-second intro</span>
+                <span class="video-slot__meta">1:00 &middot; captions on &middot; read the transcript</span>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <h3 class="label" style="color:var(--color-text-muted)">Before &middot; 5 steps, 2 of them waiting</h3>
+          <ol class="steps">
+              <li class="step">Product page</li>
+              <li class="step-arrow" aria-hidden="true">&rarr;</li>
+              <li class="step">Product information</li>
+              <li class="step-arrow" aria-hidden="true">&rarr;</li>
+              <li class="step step--wait">Interest form</li>
+              <li class="step-arrow" aria-hidden="true">&rarr;</li>
+              <li class="step step--wait">Wait for an email</li>
+              <li class="step-arrow" aria-hidden="true">&rarr;</li>
+              <li class="step">AAT store</li>
+          </ol>
+          <p class="journey__caption">Product names like AAT Essentials meant nothing to new visitors, and the form was the only way forward.</p>
+        </div>
+        <div class="reveal">
+          <h3 class="label accent">After &middot; 4 steps, straight to the store</h3>
+          <ol class="steps steps--after">
+              <li class="step step--after">Finance courses landing page</li>
+              <li class="step-arrow" aria-hidden="true">&rarr;</li>
+              <li class="step step--after">Choose who you are</li>
+              <li class="step-arrow" aria-hidden="true">&rarr;</li>
+              <li class="step step--after">Courses that fit</li>
+              <li class="step-arrow" aria-hidden="true">&rarr;</li>
+              <li class="step step--after">AAT store</li>
+          </ol>
+          <p class="journey__caption">A shorter interest form is still there as a side path, so marketing keeps the lead data without it being a gate.</p>
+        </div>
+        <div class="gap-note reveal"><p>Check the step counts match your journey map</p></div>
+      </div>
+    </section>
+
+    <!-- ===== The thread: six chapters ===== -->
+    <div class="wrap thread">
+      <!-- ----- 01 The data ----- -->
+      <article class="chapter" aria-labelledby="ch01">
+        <div class="spine" aria-hidden="true">
+          <span class="spine__node">01</span>
+          <span class="spine__line"></span>
+        </div>
+        <div class="chapter__content">
+          <p class="eyebrow reveal">The data</p>
+          <h2 class="t-chapter reveal" id="ch01">Courses were sorted by product names people didn&rsquo;t know</h2>
+          <div class="chapter__split reveal">
+            <div class="prose">
+              <p>AAT's commercial courses sat on product pages with names like AAT Essentials and Finance Business Basics. If you didn't already know what those were, there was nothing to tell you which one was for you.</p>
+              <p>Even once you'd found the right course, you couldn't buy it. You filled in a HubSpot interest form, waited for an email, and only then got a link to the AAT store.</p>
+              <p>The business wanted to grow commercial training income to &pound;560k in FY26/27, join up the B2C and B2B journeys, and convert more of the people already landing on these pages.</p>
+            </div>
+            <aside class="panel">
+              <p class="eyebrow">The evidence</p>
+              <div class="gap-note"><p>Page traffic, form completions, or how many enquiries turned into sales</p></div>
+            </aside>
+          </div>
+          <div class="placeholder reveal" style="--ph-height: 520px"><p>Old AAT Essentials product page, full length, annotated: the long HubSpot form was the only next step and there was no link to buy.</p></div>
+        </div>
+      </article>
+
+      <!-- ----- 02 The people ----- -->
+      <article class="chapter" aria-labelledby="ch02">
+        <div class="spine" aria-hidden="true">
+          <span class="spine__node">02</span>
+          <span class="spine__line"></span>
+        </div>
+        <div class="chapter__content">
+          <p class="eyebrow reveal">The people</p>
+          <h2 class="t-chapter reveal" id="ch02">People wanted to buy quickly. The business wanted to know who they were.</h2>
+          <p class="reveal">I joined a workshop with marketing where we stepped back from the products and asked who was actually buying. We landed on three audiences: finance courses for non-finance professionals, for finance professionals, and for businesses.</p>
+          <ul class="row row--16 reveal" style="list-style:none;padding:0" aria-label="Three audiences">
+            <li class="panel audience-card"><p class="eyebrow eyebrow--muted">Audience</p><p class="t-h3" style="font-family:var(--font-serif);color:var(--color-text-primary)">Non-finance professionals</p></li>
+            <li class="panel audience-card"><p class="eyebrow eyebrow--muted">Audience</p><p class="t-h3" style="font-family:var(--font-serif);color:var(--color-text-primary)">Finance professionals</p></li>
+            <li class="panel audience-card"><p class="eyebrow eyebrow--muted">Audience</p><p class="t-h3" style="font-family:var(--font-serif);color:var(--color-text-primary)">Businesses</p></li>
+          </ul>
+          <div class="gap-note reveal"><p>What shaped those audiences? Sales insight, analytics, enquiry data, or my time as a sales advisor</p></div>
+          <blockquote class="big-quote reveal">&ldquo;Give people a short path to the store, without losing the lead data marketing needed.&rdquo;</blockquote>
+        </div>
+      </article>
+
+      <!-- ----- 03 The decision ----- -->
+      <article class="chapter" aria-labelledby="ch03">
+        <div class="spine" aria-hidden="true">
+          <span class="spine__node">03</span>
+          <span class="spine__line"></span>
+        </div>
+        <div class="chapter__content">
+          <p class="eyebrow reveal">The decision</p>
+          <h2 class="t-chapter reveal" id="ch03">One landing page that routes people, then straight to the store</h2>
+          <p class="reveal">I designed the finance courses landing page, which sends people to the right section based on who they are, and the two pages for professionals. Each audience page lists the courses that fit, and every course links straight to the store.</p>
+          <div class="placeholder reveal" style="--ph-height: 560px"><p>Figma design of the finance courses landing page, annotated to show the three audience routes.</p></div>
+          <div class="row reveal">
+            <div class="placeholder" style="--ph-height: 460px"><p>Non-finance professionals page: a course card that links straight to the store.</p></div>
+            <div class="placeholder" style="--ph-height: 460px"><p>Finance professionals page.</p></div>
+          </div>
+          <div class="panel reveal" style="padding:24px 28px">
+            <div class="prose" style="--x:0">
+              <p class="eyebrow">Side path</p>
+              <h3 class="t-h3">Shortening the form instead of removing it</h3>
+              <p>Marketing still needed customer details, so the HubSpot form stayed. It was long and made the pages heavy, so I worked through which fields we really needed and helped cut it down.</p>
+              <div class="gap-note"><p>X fields before, Y fields after</p></div>
+              <div class="placeholder" style="--ph-height: 320px"><p>The HubSpot form before and after, side by side, with the number of fields on each.</p></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ----- 04 The constraint ----- -->
+      <article class="chapter" aria-labelledby="ch04">
+        <div class="spine" aria-hidden="true">
+          <span class="spine__node">04</span>
+          <span class="spine__line"></span>
+        </div>
+        <div class="chapter__content">
+          <p class="eyebrow reveal">The constraint</p>
+          <h2 class="t-chapter reveal" id="ch04">When the new components couldn&rsquo;t be built in time, I kept the flow and changed the parts</h2>
+          <p class="reveal">My first designs introduced new components, including a Course Spotlight, a Course Push Panel and a Links Panel, to bring the most useful course details up front.</p>
+          <p class="reveal">Development capacity ran short, so we were asked to rebuild the pages using existing Drupal components.</p>
+          <div class="pushback theme-dark reveal">
+            <p class="eyebrow">Where I pushed back</p>
+            <p class="t-h3" style="font-family:var(--font-serif);font-weight:500;color:var(--color-text-primary)">I raised that the journey would be less clear this way, then redesigned the pages to keep the audience-led flow intact.</p>
+          </div>
+          <p class="reveal">The flow survived. What we lost was how quickly people could see some of the course details.</p>
+          <div class="gap-note reveal"><p>Which details moved lower down, e.g. dates, format, price or skills</p></div>
+          <div class="row reveal">
+            <figure class="stack" style="--stack:10px">
+              <figcaption class="label">As designed</figcaption>
+              <div class="placeholder" style="--ph-height: 380px"><p>Course Spotlight component as designed in Figma.</p></div>
+            </figure>
+            <figure class="stack" style="--stack:10px">
+              <figcaption class="label">As built</figcaption>
+              <div class="placeholder" style="--ph-height: 380px"><p>The same content built with existing Drupal components, annotated to show what moved.</p></div>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- ----- 05 The outcome ----- -->
+      <article class="chapter" aria-labelledby="ch05">
+        <div class="spine" aria-hidden="true">
+          <span class="spine__node">05</span>
+          <span class="spine__line"></span>
+        </div>
+        <div class="chapter__content">
+          <p class="eyebrow reveal">The outcome</p>
+          <h2 class="t-chapter reveal" id="ch05">The pages are live, and people can now go straight to the store</h2>
+          <ul class="prose reveal">
+            <li>Five pages live: the landing page plus four audience pages.</li>
+            <li>For the first time, people can buy from the website without going through a form and email first.</li>
+            <li>The new components are built and waiting for QA, paused behind a larger systems project.</li>
+          </ul>
+          <p class="reveal">It's early, so I don't have results yet.</p>
+          <div class="gap-note reveal"><p>Any early numbers</p></div>
+          <h3 class="eyebrow reveal">What I&rsquo;d measure next</h3>
+          <div class="measures" data-stagger>
+            <div class="reveal"><div class="panel measure"><p class="measure__num" aria-hidden="true">&mdash;</p><p class="label">Store click-through</p><p>From each audience page, compared with the old form route</p></div></div>
+            <div class="reveal"><div class="panel measure"><p class="measure__num" aria-hidden="true">&mdash;</p><p class="label">Audience choice</p><p>Which audience people pick on the landing page, and where they drop off</p></div></div>
+            <div class="reveal"><div class="panel measure"><p class="measure__num" aria-hidden="true">&mdash;</p><p class="label">Form completions</p><p>Before and after the shorter form</p></div></div>
+            <div class="reveal"><div class="panel measure"><p class="measure__num" aria-hidden="true">&mdash;</p><p class="label">Sales by audience</p><p>Which group is driving commercial income</p></div></div>
+          </div>
+          <div class="row row--end reveal">
+            <div class="placeholder" style="--ph-height: 400px"><p>Live landing page on desktop.</p></div>
+            <div class="placeholder" style="--ph-height:400px;flex:0 0 220px"><p>Live landing page on mobile.</p></div>
+          </div>
+          <div class="gap-note reveal"><p>Add the live links</p></div>
+        </div>
+      </article>
+
+      <!-- ----- 06 The lesson ----- -->
+      <article class="chapter" aria-labelledby="ch06">
+        <div class="spine" aria-hidden="true">
+          <span class="spine__node">06</span>
+        </div>
+        <div class="chapter__content">
+          <p class="eyebrow reveal">The lesson</p>
+          <h2 class="t-chapter reveal" id="ch06">Map every way in before you change where things live</h2>
+          <p class="reveal">After launch, I found that a business skills link in a card on the qualifications and courses page still took people to the finance courses landing page. A recrawl ticket had been raised earlier in the project but got missed.</p>
+          <p class="reveal">I wrote up which journeys were affected and what we'd need to check if more courses moved. Next time, I'd map every entry point into the old pages before launch, not after.</p>
+          <div class="gap-note reveal"><p>One more lesson, e.g. raising the build constraint earlier, or agreeing success measures before launch</p></div>
+          <div class="placeholder reveal" style="--ph-height: 400px"><p>Diagram of the pages and navigation items that link into the commercial pages, with the broken business skills route marked.</p></div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- ===== Next case study ===== -->
+    <div class="wrap next-wrap">
+      <a class="next theme-dark reveal" href="student-registration.html">
+        <span>
+          <span class="eyebrow" style="display:block">Next case study</span>
+          <span class="next__title" style="display:block">Checking the evidence before redesigning registration</span>
+        </span>
+        <span class="next__go">Read it &rarr;</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- ===== Footer (always dark) ===== -->
+  <footer class="site-footer theme-dark" id="contact">
+    <div class="strip draw" aria-hidden="true"></div>
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__top">
+        <div class="site-footer__contact">
+          <h2 class="t-h2">Let's talk</h2>
+          <p>I'm open to UX strategy roles in London and remote. The quickest way to reach me is LinkedIn or email.</p>
+        </div>
+        <ul class="site-footer__links">
+          <li><a class="is-accent" href="https://www.linkedin.com/in/tbascombe">LinkedIn</a></li>
+          <li><a class="is-accent" href="mailto:tanhya.bascombe@gmail.com">Email me</a></li>
+          <li><a href="images/Tanhya_Bascombe_CV.pdf">Download CV (PDF)</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </div>
+      <hr class="site-footer__divider">
+      <p class="site-footer__small">&copy; <span data-year>2026</span> Tanhya Bascombe &middot; Designed in Figma, built in code</p>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

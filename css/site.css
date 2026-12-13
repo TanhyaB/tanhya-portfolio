@@ -474,8 +474,7 @@ a:hover { color: var(--color-text-primary); }
 }
 .arch img { width: 100%; height: 100%; object-fit: cover; }
 .arch { position: relative; }
-/* Matches the crop in Figma: the portrait sits inside the arch on white */
-.arch--photo-home img { position: absolute; max-width: none; width: 125.14%; height: 100%; left: -13.75%; top: -6.43%; object-fit: cover; }
+.arch--photo-home img { object-position: 50% 15%; }
 
 .work { padding-top: 64px; padding-bottom: 80px; }
 .work__heading {
@@ -922,7 +921,6 @@ a:hover { color: var(--color-text-primary); }
   .home-hero__body { flex-direction: column-reverse; align-items: stretch; gap: 24px; padding-top: 4px; }
   .home-hero__intro { padding-bottom: 48px; }
   .arch { width: 100%; max-width: 420px; height: 260px; border-radius: 171px 171px 0 0; }
-  .arch--photo-home img { width: 100%; height: 129.84%; left: -4.68%; top: -5.69%; }
   .strip--thick { height: 8px; }
 
   .work { padding-top: 48px; padding-bottom: 56px; }

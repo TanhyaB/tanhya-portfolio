@@ -1024,3 +1024,4 @@ a:hover { color: var(--color-text-primary); }
 .wire-fig { margin: 0; }
 .wire-fig figcaption { margin-bottom: 10px; }
 .wire-fig__note { font-size: 14px; color: var(--color-text-muted); margin-top: 12px; max-width: 380px; }
+.shot { display: block; width: 100%; max-width: 380px; height: auto; border-radius: 14px; border: 1.5px solid #c9c2b5; background: #fff; box-shadow: 0 10px 24px rgba(18,24,41,.10); }

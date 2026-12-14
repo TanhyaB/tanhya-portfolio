@@ -474,7 +474,9 @@ a:hover { color: var(--color-text-primary); }
 }
 .arch img { width: 100%; height: 100%; object-fit: cover; }
 .arch { position: relative; }
-.arch--photo-home img { object-position: 50% 15%; }
+.arch--pattern { background: #141414; }
+.arch--pattern img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+[data-theme="dark"] .arch--pattern { box-shadow: 0 0 0 1px var(--color-border-default); }
 
 .work { padding-top: 64px; padding-bottom: 80px; }
 .work__heading {

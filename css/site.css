@@ -1052,5 +1052,5 @@ a:hover { color: var(--color-text-primary); }
 .linkmap__arrow { color: var(--color-text-muted); font-size: 20px; }
 .linkmap .flow__node { text-align: left; }
 .linkmap__wrong { text-decoration: line-through; text-decoration-color: var(--color-decor-earth); text-decoration-thickness: 2px; }
-.linkmap-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; }
+.linkmap-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 28px 24px; }
 @media (max-width: 860px) { .linkmap-pair { grid-template-columns: 1fr; } }

@@ -1000,3 +1000,4 @@ a:hover { color: var(--color-text-primary); }
   .site-header, .theme-switch, .menu-button, .video-slot { display: none; }
   .js .reveal { opacity: 1; transform: none; }
 }
+.funnel__text--on { color: #121829; font-weight: 600; }

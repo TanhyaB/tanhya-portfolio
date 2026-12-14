@@ -90,7 +90,7 @@
         <div class="qa__answer">
           <p class="eyebrow eyebrow--muted reveal">What I found</p>
           <p class="body-lg reveal">I started with the registration funnel in Google Analytics. Two things stood out: a big drop at Step 2 on mobile, and errors when people tried to create an account.</p>
-          <div class="gap-note reveal"><p>The numbers, e.g. X% of mobile users left at Step 2 compared with Y% on desktop</p></div>
+          <p class="body-lg reveal">Step 2, &ldquo;How are you studying?&rdquo;, had the biggest steady drop in the journey. On mobile, about a third of people (33%) left there, compared with 5 to 6% on desktop. More than three quarters of everyone we lost at Step 2 was on a phone, and it was the same story a year earlier (35% on mobile). This wasn&rsquo;t a blip.</p>
           <p class="body-lg reveal">My first question was simple: why are people leaving there? Answering it properly took me somewhere I didn't expect.</p>
           <div class="placeholder reveal" style="--ph-height: 380px"><p>GA funnel exploration, cropped and anonymised, with the Step 2 mobile drop and account creation errors circled.</p></div>
         </div>
@@ -107,17 +107,20 @@
         <div class="qa__answer">
           <p class="eyebrow eyebrow--muted reveal">What I found</p>
           <p class="qa__big reveal">Not yet.</p>
-          <p class="body-lg reveal">Some events were firing twice, which inflated the numbers. Two steps, Create an account and Step 1, weren't tracked at all, so the funnel started partway through the journey.</p>
-          <figure class="funnel theme-dark reveal" aria-labelledby="funnel-cap" data-stagger>
+          <p class="body-lg reveal">Two steps, Create an account and Step 1, weren't tracked at all, so the funnel had a hole right where people were leaving after the Basket. Some events were firing twice, last year's Basket figure turned out to be broken tracking, and &ldquo;Payment&rdquo; only meant reaching the payment page. Nothing told us whether someone actually paid.</p>
+          <figure class="funnel theme-dark reveal" aria-labelledby="funnel-title" aria-describedby="funnel-cap" data-stagger>
             <p class="eyebrow" id="funnel-title">The funnel, drawn honestly</p>
-            <div class="funnel__row"><span class="funnel__label funnel__label--off">Create an account</span><div class="funnel__track"><span class="funnel__bar funnel__bar--ghost" style="--w:100%"></span><span class="funnel__text" style="left:16px">Not tracked</span></div></div>
-            <div class="funnel__row"><span class="funnel__label funnel__label--off">Step 1</span><div class="funnel__track"><span class="funnel__bar funnel__bar--ghost" style="--w:92%"></span><span class="funnel__text" style="left:16px">Not tracked</span></div></div>
-            <div class="funnel__row funnel__row--gap"><span class="funnel__label">Step 2</span><div class="funnel__track"><span class="funnel__bar reveal-bar" style="--w:84%"></span><span class="funnel__drop" style="--l:45.8%;--w:38%"></span><span class="funnel__text funnel__text--strong" style="left:calc(45.8% + 13px)">Big drop on mobile</span><span class="funnel__pill">&times;2&nbsp; some events counted twice</span></div></div>
-            <div class="funnel__row"><span class="funnel__label">Step 3</span><div class="funnel__track"><span class="funnel__bar funnel__bar--soft reveal-bar" style="--w:46%"></span></div></div>
-            <div class="funnel__row"><span class="funnel__label">Registered</span><div class="funnel__track"><span class="funnel__bar funnel__bar--soft reveal-bar" style="--w:40%"></span></div></div>
-            <figcaption class="funnel__note" id="funnel-cap">Illustrative shape. Swap in your real numbers once tracking is fixed. Create an account and Step 1 weren&rsquo;t tracked, some Step 2 events were counted twice, and the biggest drop was at Step 2 on mobile.</figcaption>
+            <div class="funnel__row"><span class="funnel__label">Register with us</span><div class="funnel__track"><span class="funnel__bar reveal-bar" style="--w:100%"></span><span class="funnel__text funnel__text--on" style="left:14px">100%</span></div></div>
+            <div class="funnel__row"><span class="funnel__label">Basket</span><div class="funnel__track"><span class="funnel__bar reveal-bar" style="--w:91%"></span><span class="funnel__text funnel__text--on" style="left:14px">91%</span></div></div>
+            <div class="funnel__row"><span class="funnel__label funnel__label--off">Create an account</span><div class="funnel__track"><span class="funnel__bar funnel__bar--ghost" style="--w:91%"></span><span class="funnel__text" style="left:14px">Not tracked</span></div></div>
+            <div class="funnel__row"><span class="funnel__label funnel__label--off">Step 1</span><div class="funnel__track"><span class="funnel__bar funnel__bar--ghost" style="--w:91%"></span><span class="funnel__text" style="left:14px">Not tracked</span></div></div>
+            <div class="funnel__row funnel__row--gap"><span class="funnel__label">Step 2</span><div class="funnel__track"><span class="funnel__bar reveal-bar" style="--w:79%"></span><span class="funnel__text funnel__text--on" style="left:14px">79%</span><span class="funnel__drop" style="--l:67%;--w:12%"></span><span class="funnel__pill">1 in 3 on mobile leave here</span></div></div>
+            <div class="funnel__row"><span class="funnel__label">Step 3</span><div class="funnel__track"><span class="funnel__bar funnel__bar--soft reveal-bar" style="--w:67%"></span><span class="funnel__text funnel__text--on" style="left:14px">67%</span></div></div>
+            <div class="funnel__row"><span class="funnel__label">Step 4</span><div class="funnel__track"><span class="funnel__bar funnel__bar--soft reveal-bar" style="--w:67%"></span><span class="funnel__text funnel__text--on" style="left:14px">67%</span></div></div>
+            <div class="funnel__row"><span class="funnel__label">Payment page</span><div class="funnel__track"><span class="funnel__bar funnel__bar--soft reveal-bar" style="--w:67%"></span><span class="funnel__text funnel__text--on" style="left:14px">67%</span></div></div>
+            <figcaption class="funnel__note" id="funnel-cap">Share of people who started at Register with us and reached each step, 1 August to 31 October 2026 (Google Analytics, prospects on the Qualifications and courses route). Create an account and Step 1 weren&rsquo;t funnel steps, so the drop after the Basket can&rsquo;t be pinned to either. &ldquo;Payment page&rdquo; means reaching it, not paying.</figcaption>
           </figure>
-          <p class="body-lg reveal">If we redesigned now, we'd have no reliable way to tell whether the new version was better. So I went to Fresh Egg, then raised tickets to remove the duplicate events and add the two missing steps.</p>
+          <p class="body-lg reveal">If we redesigned now, we'd have no reliable way to tell whether the new version was better. So I went to Fresh Egg, then raised tickets to remove the duplicate events, add the two missing steps and add an event for a completed payment.</p>
         </div>
       </div>
     </section>
@@ -144,15 +147,15 @@
           <ul class="board__list" data-stagger>
             <li class="reveal postit" style="left:2.82%;top:30px;--tilt:1.2deg"><p class="eyebrow">Exhibit A</p><p class="label">GA funnel</p><p>A big drop at Step 2 on mobile, and errors when creating an account.</p></li>
             <li class="reveal postit" style="left:2.85%;top:220px;--tilt:1.2deg"><p class="eyebrow">Exhibit B</p><p class="label">Duplicate events</p><p>Some events fired twice, inflating the numbers.</p></li>
-            <li class="reveal postit" style="left:3.09%;top:396px;--tilt:-1deg"><p class="eyebrow">Exhibit C</p><p class="label">Two steps not tracked</p><p>Create an account and Step 1 were missing, so the funnel started halfway.</p></li>
+            <li class="reveal postit" style="left:3.09%;top:396px;--tilt:-1deg"><p class="eyebrow">Exhibit C</p><p class="label">Two steps not tracked</p><p>Create an account and Step 1 were missing, so the funnel had a gap in the middle.</p></li>
             <li class="reveal postit" style="left:30.86%;top:126px;--tilt:-1deg"><p class="eyebrow eyebrow--muted">Asked</p><p class="label">Fresh Egg</p><p>How the tracking was set up, and what was missing or doubled.</p></li>
-            <li class="reveal postit" style="left:30.86%;top:356px;--tilt:-1deg"><p class="eyebrow eyebrow--muted">Asked</p><p class="label">Subject experts</p><p><span class="fill-in">[To fill in] What you asked them.</span></p></li>
+            <li class="reveal postit" style="left:30.86%;top:356px;--tilt:-1deg"><p class="eyebrow eyebrow--muted">Asked</p><p class="label">Subject experts</p><p>What the ULN and SCN are used for, and who actually needs them.</p></li>
             <li class="reveal postit" style="left:57.10%;top:236px;--tilt:-1deg"><p class="eyebrow eyebrow--muted">Asked</p><p class="label">EPA team</p><p>Why we ask for a ULN or SCN, and what happens without it.</p></li>
             <li class="reveal postit postit--decision" style="left:79.94%;top:60px;--tilt:1.2deg"><p class="eyebrow">Changed my mind</p><p class="label">Keep the ULN field, and explain it</p><p>Removing it would only move the problem further down the line.</p></li>
             <li class="reveal postit postit--decision" style="left:79.94%;top:380px;--tilt:1.2deg"><p class="eyebrow">Plan</p><p class="label">Fix the tracking first</p><p>Then a prioritised list of opportunities and low-fi concepts.</p></li>
           </ul>
         </div>
-        <div class="gap-note reveal"><p>Anything else you used, e.g. support tickets, form error messages, or your own walkthrough on mobile</p></div>
+        <p class="body-lg board-section__intro reveal" style="margin-top:32px">Alongside the funnel, I walked the journey myself on desktop and mobile, pulled the form error report, and listed every field we ask a new student for: why we collect it, who uses it, and whether to keep, move or remove it.</p>
       </div>
     </section>
 
@@ -189,7 +192,7 @@
         </div>
         <div class="qa__answer">
           <p class="body-lg reveal">Part of the journey asks for a Unique Learner Number (ULN) or, in Scotland, a Scottish Candidate Number (SCN). It looked like a sticking point. Most students won't know their number off the top of their head, so my first instinct was to recommend taking it out.</p>
-          <div class="gap-note reveal"><p>The evidence, e.g. errors on that field, people leaving at that step, or support queries about it</p></div>
+          <p class="body-lg reveal">The evidence pointed the same way. Step 2 was where a third of mobile users left. The page asks for three things at once (provider, ULN and SCN), and if you don&rsquo;t know your provider yet, it tells you to call us. The error &ldquo;Please enter ten numbers&rdquo; came up more than 1,000 times in three months, even though the hint says nine or ten digits and an SCN has nine.</p>
           <div class="shift reveal">
             <div class="shift__box shift__box--before">
               <p class="eyebrow">First instinct</p>
@@ -202,7 +205,7 @@
             </div>
           </div>
           <p class="body-lg reveal">Removing the field wouldn't have removed the problem. It would just have moved it further down the line, to a point where it's harder for the student and the team to fix. So my recommendation became: tell people why we ask, where to find their number, and what to do if they don't have one.</p>
-          <div class="gap-note reveal"><p>Why it&rsquo;s needed, e.g. we need it to match apprentices to their end-point assessment and records</p></div>
+          <p class="body-lg reveal">Here&rsquo;s why it matters. AAT only sends results to a learner&rsquo;s Personal Learning Record from the moment their ULN is added, so anything earlier is lost. It&rsquo;s also used in Department for Education reporting, and it&rsquo;s mandatory for apprentices. For most students it&rsquo;s optional, so it stays optional, with the right check for each number: 10 digits for a ULN, 9 for an SCN.</p>
           <div class="row row--16 reveal">
             <figure class="stack" style="--stack:8px"><figcaption class="label">Now</figcaption><div class="placeholder" style="--ph-height: 340px"><p>The current ULN/SCN field.</p></div></figure>
             <figure class="stack" style="--stack:8px"><figcaption class="label">My low-fi concept</figcaption><div class="placeholder" style="--ph-height: 340px"><p>Same field with a &ldquo;why we ask&rdquo; line, a &ldquo;where to find it&rdquo; hint and a route for people who don&rsquo;t have one.</p></div></figure>
@@ -221,12 +224,13 @@
         <div class="qa__answer">
           <p class="qa__mid reveal">Fix the data. Then the rest, in order.</p>
           <p class="body-lg reveal">I pulled everything together into a list of opportunities and prioritised them. Fixing the tracking went to the top. Without it, nothing else could be measured.</p>
-          <div class="gap-note reveal"><p>How you prioritised, e.g. impact on students, effort, and how confident we were in the evidence</p></div>
+          <p class="body-lg reveal">I sorted every opportunity by what it would take to change. Copy changes we could make without developers came first. Changes that need development went on the roadmap. Anything we weren&rsquo;t sure about went to the developer check-in. Each one says where it sits in the journey, how many people we lose there, and the evidence behind it.</p>
           <ol class="priorities reveal" aria-label="Prioritised opportunities">
             <li class="priority"><span class="priority__num" aria-hidden="true">01</span><div class="priority__text"><h3 class="t-h3">Fix the tracking</h3><p>Remove duplicate events, add the two missing steps</p></div><span class="status-pill theme-dark">Raised</span></li>
-            <li class="priority"><span class="priority__num" aria-hidden="true">02</span><div class="priority__text"><h3 class="t-h3">Opportunity 2</h3><p class="fill-in">[To fill in] e.g. explain the ULN/SCN field</p></div></li>
-            <li class="priority"><span class="priority__num" aria-hidden="true">03</span><div class="priority__text"><h3 class="t-h3">Opportunity 3</h3><p class="fill-in">[To fill in] e.g. clearer account creation errors</p></div></li>
-            <li class="priority"><span class="priority__num" aria-hidden="true">04</span><div class="priority__text"><h3 class="t-h3">Opportunity 4</h3><p class="fill-in">[To fill in] e.g. make Step 2 easier on mobile</p></div></li>
+            <li class="priority"><span class="priority__num" aria-hidden="true">02</span><div class="priority__text"><h3 class="t-h3">Make Step 2 clearer on mobile</h3><p>Reword &ldquo;I don&rsquo;t know yet&rdquo; so it doesn&rsquo;t send people to the phone, and cut the three intro paragraphs. No developers needed.</p></div></li>
+            <li class="priority"><span class="priority__num" aria-hidden="true">03</span><div class="priority__text"><h3 class="t-h3">Say what you&rsquo;ll need, up front</h3><p>A &ldquo;Before you start&rdquo; box on the Basket, where 44% of mobile users begin. Card or payment code, provider details, and a ULN or SCN if you have one.</p></div></li>
+            <li class="priority"><span class="priority__num" aria-hidden="true">04</span><div class="priority__text"><h3 class="t-h3">Explain the ULN and SCN</h3><p>Plain-English help on why we ask and where to find it, with the right check for each number. Needs development.</p></div></li>
+            <li class="priority"><span class="priority__num" aria-hidden="true">05</span><div class="priority__text"><h3 class="t-h3">A shorter, kinder account form</h3><p>About 20 questions sit before Step 1. Inline errors, no &ldquo;confirm email&rdquo;, and contact preferences moved to the end.</p></div></li>
           </ol>
           <p class="body-lg reveal">I sketched the top opportunities as low-fi concepts in Figma. I kept them rough on purpose: they're there to show direction and start conversations, not to sign off a design before we have data we trust.</p>
           <div class="row row--16 reveal">
@@ -257,10 +261,10 @@
         </div>
         <h3 class="eyebrow reveal" style="margin-top:40px">What I&rsquo;d measure next</h3>
         <div class="measures-4" data-stagger>
-          <div class="measure-note reveal" style="--tilt:1deg"><p class="measure__num" aria-hidden="true">&mdash;</p><p class="label">Step completion</p><p>At each step, from Create an account to the end</p></div>
-          <div class="measure-note reveal" style="--tilt:-1deg"><p class="measure__num" aria-hidden="true">&mdash;</p><p class="label">Step 2 on mobile</p><p>Drop-off on mobile compared with desktop</p></div>
-          <div class="measure-note reveal" style="--tilt:-1deg"><p class="measure__num" aria-hidden="true">&mdash;</p><p class="label">Account errors</p><p>How many, and which come up most</p></div>
-          <div class="measure-note reveal" style="--tilt:1deg"><p class="measure__num" aria-hidden="true">&mdash;</p><p class="label">ULN/SCN queries</p><p>Errors and support queries, before and after the explanation</p></div>
+          <div class="measure-note reveal" style="--tilt:1deg"><p class="measure__num">67%</p><p class="label">Step completion</p><p>Reach the payment page today. Next: every step, from Create an account to a completed payment</p></div>
+          <div class="measure-note reveal" style="--tilt:-1deg"><p class="measure__num">33%</p><p class="label">Step 2 on mobile</p><p>Leave at Step 2 on mobile today, against 5 to 6% on desktop</p></div>
+          <div class="measure-note reveal" style="--tilt:-1deg"><p class="measure__num" aria-hidden="true">&mdash;</p><p class="label">Account errors</p><p>How many, and which come up most. Email and password rules lead today</p></div>
+          <div class="measure-note reveal" style="--tilt:1deg"><p class="measure__num">1,000+</p><p class="label">ULN/SCN errors</p><p>&ldquo;Please enter ten numbers&rdquo; in three months. Errors and support queries, before and after the explanation</p></div>
         </div>
       </div>
     </section>

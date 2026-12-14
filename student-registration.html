@@ -207,8 +207,33 @@
           <p class="body-lg reveal">Removing the field wouldn't have removed the problem. It would just have moved it further down the line, to a point where it's harder for the student and the team to fix. So my recommendation became: tell people why we ask, where to find their number, and what to do if they don't have one.</p>
           <p class="body-lg reveal">Here&rsquo;s why it matters. AAT only sends results to a learner&rsquo;s Personal Learning Record from the moment their ULN is added, so anything earlier is lost. It&rsquo;s also used in Department for Education reporting, and it&rsquo;s mandatory for apprentices. For most students it&rsquo;s optional, so it stays optional, with the right check for each number: 10 digits for a ULN, 9 for an SCN.</p>
           <div class="row row--16 reveal">
-            <figure class="stack" style="--stack:8px"><figcaption class="label">Now</figcaption><div class="placeholder" style="--ph-height: 340px"><p>The current ULN/SCN field.</p></div></figure>
-            <figure class="stack" style="--stack:8px"><figcaption class="label">My low-fi concept</figcaption><div class="placeholder" style="--ph-height: 340px"><p>Same field with a &ldquo;why we ask&rdquo; line, a &ldquo;where to find it&rdquo; hint and a route for people who don&rsquo;t have one.</p></div></figure>
+            <figure class="stack wire-fig" style="--stack:8px"><figcaption class="label">Now (redrawn)</figcaption>
+              <div class="wire wire--before" role="img" aria-label="Sketch of the current Step 2 on mobile: three intro paragraphs, a training provider question with a 'call us' route, then two optional fields for ULN and SCN with no explanation, showing the error 'Please enter ten numbers'.">
+                <p class="wire__step">Step 2 of 5</p>
+                <p class="wire__h">How are you studying?</p>
+                <p class="wire__hint">Three paragraphs of intro text&hellip;</p>
+                <div class="wire__box"><p class="wire__q">Are you studying with a college or training provider?</p><p>&#9675; Yes &nbsp; &#9675; No &nbsp; &#9675; Don&rsquo;t know yet</p><p class="wire__hint">If you don&rsquo;t know yet, you&rsquo;ll need to call us.</p></div>
+                <div class="wire__box"><p class="wire__q">Do you have a ULN or SCN?</p><p class="wire__hint">Enter your ULN (optional)</p><div class="wire__input wire__input--error">12345678</div><p class="wire__error">Please enter ten numbers</p><p class="wire__hint">Enter your SCN (optional)</p><div class="wire__input">&nbsp;</div></div>
+                <p class="wire__btn">Next step</p>
+              </div>
+              <p class="wire-fig__note">1,000+ &ldquo;Please enter ten numbers&rdquo; errors in three months, and nothing says what a ULN is.</p>
+            </figure>
+            <figure class="stack wire-fig" style="--stack:8px"><figcaption class="label">My low-fi concept</figcaption>
+              <div class="wire" role="img" aria-label="Low-fi concept of Step 2 on mobile: the ULN and SCN stay optional, with a line on why to add it now, an opened 'What is a ULN or SCN?' help panel explaining each number and where to find it, then a 10-digit ULN field and a 9-digit SCN field.">
+                <p class="wire__step">Step 2 of 4</p>
+                <p class="wire__h">How are you studying?</p>
+                <div class="wire__box">
+                  <p class="wire__q">Unique Learner Number (ULN) or Scottish Candidate Number (SCN), optional</p>
+                  <p class="wire__hint">If you have one, add it now so your results go on your learning record from the start.</p>
+                  <p class="wire__q" style="font-size:13px">&#9662; What is a ULN or SCN?</p>
+                  <div class="wire__help"><p><b>ULN:</b> 10 digits, for learners aged 14 and over in England, Wales and Northern Ireland. Your school, college or provider can tell you.</p><p><b>SCN:</b> 9 digits, for learners in Scotland. It&rsquo;s on your Scottish certificate.</p><p>Don&rsquo;t have one? Leave these blank and continue.</p></div>
+                  <p class="wire__hint">ULN, 10 digits</p><div class="wire__input">For example, 1234567890</div>
+                  <p class="wire__hint">SCN, 9 digits (Scotland only)</p><div class="wire__input">For example, 123456789</div>
+                </div>
+                <p class="wire__btn">Continue</p>
+              </div>
+              <p class="wire-fig__note">Why we ask, where to find it, the right length for each, and permission to leave it blank.</p>
+            </figure>
           </div>
         </div>
       </div>
@@ -226,7 +251,7 @@
           <p class="body-lg reveal">I pulled everything together into a list of opportunities and prioritised them. Fixing the tracking went to the top. Without it, nothing else could be measured.</p>
           <p class="body-lg reveal">I sorted every opportunity by what it would take to change. Copy changes we could make without developers came first. Changes that need development went on the roadmap. Anything we weren&rsquo;t sure about went to the developer check-in. Each one says where it sits in the journey, how many people we lose there, and the evidence behind it.</p>
           <ol class="priorities reveal" aria-label="Prioritised opportunities">
-            <li class="priority"><span class="priority__num" aria-hidden="true">01</span><div class="priority__text"><h3 class="t-h3">Fix the tracking</h3><p>Remove duplicate events, add the two missing steps</p></div><span class="status-pill theme-dark">Raised</span></li>
+            <li class="priority"><span class="priority__num" aria-hidden="true">01</span><div class="priority__text"><h3 class="t-h3">Fix the tracking</h3><p>Remove duplicate events, add the two missing steps</p></div><span class="status-pill theme-dark">In progress</span></li>
             <li class="priority"><span class="priority__num" aria-hidden="true">02</span><div class="priority__text"><h3 class="t-h3">Make Step 2 clearer on mobile</h3><p>Reword &ldquo;I don&rsquo;t know yet&rdquo; so it doesn&rsquo;t send people to the phone, and cut the three intro paragraphs. No developers needed.</p></div></li>
             <li class="priority"><span class="priority__num" aria-hidden="true">03</span><div class="priority__text"><h3 class="t-h3">Say what you&rsquo;ll need, up front</h3><p>A &ldquo;Before you start&rdquo; box on the Basket, where 44% of mobile users begin. Card or payment code, provider details, and a ULN or SCN if you have one.</p></div></li>
             <li class="priority"><span class="priority__num" aria-hidden="true">04</span><div class="priority__text"><h3 class="t-h3">Explain the ULN and SCN</h3><p>Plain-English help on why we ask and where to find it, with the right check for each number. Needs development.</p></div></li>
@@ -234,8 +259,35 @@
           </ol>
           <p class="body-lg reveal">I sketched the top opportunities as low-fi concepts in Figma. I kept them rough on purpose: they're there to show direction and start conversations, not to sign off a design before we have data we trust.</p>
           <div class="row row--16 reveal">
-            <div class="placeholder" style="--ph-height: 320px"><p>Low-fi concept: Step 2 on mobile.</p></div>
-            <div class="placeholder" style="--ph-height: 320px"><p>Low-fi concept: account creation error state.</p></div>
+            <figure class="stack wire-fig" style="--stack:8px"><figcaption class="label">Create an account, shorter and kinder</figcaption>
+              <div class="wire" role="img" aria-label="Low-fi concept of Create an account: a log in prompt, a one-line privacy note that says you'll need to verify your email, an email field with an inline error 'Enter a full email address, like name@example.com', password rules that tick off as you type, legal name guidance and date of birth as day, month, year. Country, phone and contact preferences have moved later, and confirm email is gone.">
+                <p class="wire__h">Create your MyAAT account</p>
+                <p class="wire__hint">Already have an account? Log in instead</p>
+                <p class="wire__hint">We&rsquo;ll use your information in line with our privacy notice. You&rsquo;ll need to verify your email before you can finish registering.</p>
+                <div><p class="wire__q">Email address</p><div class="wire__input wire__input--error" style="margin-top:6px">jane.smith@</div><p class="wire__error" style="margin-top:6px">Enter a full email address, like name@example.com</p></div>
+                <div><p class="wire__q">Create a password</p><div class="wire__input" style="margin-top:6px">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div><p class="wire__hint" style="margin-top:6px"><span class="wire__ok">&#10003; 8 or more characters &nbsp;&#10003; Upper and lowercase &nbsp;&#10003; A number</span> &nbsp;&#9675; A symbol, such as ! or #</p></div>
+                <p class="wire__hint">Use your full legal name, as it appears on your ID.</p>
+                <div><p class="wire__q">Date of birth</p><div class="wire__input" style="margin-top:6px">Day / Month / Year</div></div>
+                <p class="wire__btn">Create account and continue</p>
+                <p class="wire__note">Moved later: country and phone, contact preferences. Removed: confirm email.</p>
+              </div>
+            </figure>
+            <figure class="stack wire-fig" style="--stack:8px"><figcaption class="label">Next phase idea: a route for each student</figcaption>
+              <div class="wire" role="img" aria-label="Low-fi concept for the next phase: Step 2 asks how someone is studying, with options for a training provider, studying on your own, apprentice, or planning to use a provider. Apprentice is selected, which shows a required 10-digit ULN field and a training provider field.">
+                <p class="wire__step">Step 2 of 4</p>
+                <p class="wire__h">How are you studying?</p>
+                <div class="wire__box">
+                  <p class="wire__q">How are you studying for this qualification?</p>
+                  <p>&#9675; With a college or training provider</p>
+                  <p>&#9675; On my own</p>
+                  <p>&#9679; I&rsquo;m an apprentice</p>
+                  <div class="wire__help"><p><b>You&rsquo;re an apprentice</b></p><p>Your ULN is required for apprentices.</p><p class="wire__hint">ULN, 10 digits (required)</p><div class="wire__input">For example, 1234567890</div><p class="wire__hint">Your training provider</p><div class="wire__input">Start typing the name</div></div>
+                  <p>&#9675; I plan to use a provider, but haven&rsquo;t chosen one yet</p>
+                </div>
+                <p class="wire__btn">Continue</p>
+              </div>
+              <p class="wire-fig__note">Self-study students would get guidance before they pay, and AAT would finally know who is an apprentice.</p>
+            </figure>
           </div>
         </div>
       </div>
@@ -255,7 +307,7 @@
               <li><span class="done-list__tick" aria-hidden="true">&check;</span><div><p class="label">Recommendation</p><p>Changed from removing the ULN/SCN field to keeping and explaining it</p></div></li>
               <li><span class="done-list__tick" aria-hidden="true">&check;</span><div><p class="label">Plan</p><p>A prioritised list of opportunities, with low-fi concepts for the top ones</p></div></li>
             </ul>
-            <div class="gap-note reveal"><p>Are the tracking fixes done, in progress or scheduled?</p></div>
+            <p class="reveal">The tracking tickets are in. The duplicate events fix has been found, using Fresh Egg&rsquo;s brief, and the two missing steps are waiting on Fresh Egg to confirm theirs. Once both are live, I&rsquo;ll pull the funnel again and check our figures still hold.</p>
             <p class="reveal">We'd planned a walkthrough of the journey, but I moved it to the next phase so it happens once the tracking is fixed. That way we can compare what we see against a baseline we actually trust.</p>
           </div>
         </div>

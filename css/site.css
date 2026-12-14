@@ -1001,3 +1001,26 @@ a:hover { color: var(--color-text-primary); }
   .js .reveal { opacity: 1; transform: none; }
 }
 .funnel__text--on { color: #121829; font-weight: 600; }
+
+/* ---------- Low-fi wireframes (drawn in code from the Figma concepts) ---------- */
+.wire { background: #fbfaf7; color: #1f2430; border: 1.5px solid #c9c2b5; border-radius: 18px; padding: 22px 18px 20px; font: 400 14px/1.45 var(--font-sans); max-width: 380px; box-shadow: 0 10px 24px rgba(18,24,41,.10); }
+.wire > * + * { margin-top: 12px; }
+.wire__step { font-size: 12px; color: #6b6558; }
+.wire__h { font: 600 19px/1.25 var(--font-sans); margin-top: 4px; }
+.wire__box { border: 1px solid #d8d1c4; border-radius: 10px; padding: 12px; }
+.wire__box > * + * { margin-top: 8px; }
+.wire__q { font-weight: 600; }
+.wire__hint { font-size: 13px; color: #6b6558; }
+.wire__input { border: 1.5px solid #8a8478; border-radius: 6px; padding: 9px 10px; color: #8a8478; background: #fff; }
+.wire__input--error { border-color: #a3442a; border-width: 2px; }
+.wire__error { color: #a3442a; font-weight: 600; font-size: 13px; padding-left: 8px; border-left: 3px solid #a3442a; }
+.wire__ok { color: #2e5e4a; }
+.wire__help { background: #efe8da; border-radius: 8px; padding: 10px 12px; font-size: 13px; }
+.wire__help > * + * { margin-top: 6px; }
+.wire__btn { background: #1c2541; color: #fff; border-radius: 8px; padding: 11px; text-align: center; font-weight: 600; }
+.wire__note { font-size: 12px; color: #6b6558; border-top: 1px dashed #c9c2b5; padding-top: 10px; }
+.wire--before { background: #f1efea; }
+.wire--before .wire__btn { background: #8a8478; }
+.wire-fig { margin: 0; }
+.wire-fig figcaption { margin-bottom: 10px; }
+.wire-fig__note { font-size: 14px; color: var(--color-text-muted); margin-top: 12px; max-width: 380px; }

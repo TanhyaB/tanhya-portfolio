@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checking the evidence before redesigning registration · Tanhya Bascombe</title>
+  <meta name="description" content="Case study: following a drop-off in AAT's registration analytics to the people who could explain it, and changing my recommendation on the way.">
+  <!-- Sets light or dark before the page draws, so there's no flash. Light is the default;
+       on a first visit we follow the visitor's system setting. -->
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) t = 'dark';
+      if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="band-dark theme-dark">
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="nav__name" href="index.html">Tanhya Bascombe</a>
+      <div class="nav__right">
+        <ul class="nav__links" id="site-menu">
+          <li><a href="index.html#work" aria-current="page">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="images/Tanhya_Bascombe_CV.pdf">CV</a></li>
+          <li><a class="nav__cta" href="#contact">Get in touch</a></li>
+        </ul>
+        <button class="theme-switch" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+            <span class="theme-switch__ring" aria-hidden="true"></span>
+            <span class="theme-switch__knob" aria-hidden="true">
+              <svg class="icon-sun" viewBox="0 0 16 16"><circle cx="8" cy="8" r="4.5" fill="currentColor"/></svg>
+              <svg class="icon-moon" viewBox="0 0 16 16"><path d="M10.6 1.8a6.4 6.4 0 1 0 3.6 9.6A5.2 5.2 0 0 1 10.6 1.8z" fill="currentColor"/></svg>
+            </span>
+          </button>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      </div>
+    </nav>
+  </header>
+
+  </div>
+  <main id="main">
+    <!-- ===== Hero (dark) ===== -->
+    <section class="band-dark theme-dark" aria-labelledby="sr-title">
+      <div class="wrap qa-hero">
+        <div class="qa-hero__opening" data-stagger>
+          <a class="text-link back-link reveal" href="index.html#work">&larr; All work</a>
+          <p class="eyebrow reveal">It started with one question</p>
+          <p class="qa-hero__question reveal" aria-hidden="true">&ldquo;Why are prospects leaving at <span class="gold">Step 2</span>?&rdquo;</p>
+          <h1 class="qa-hero__sub reveal" id="sr-title"><span class="visually-hidden">&ldquo;Why are prospects leaving at Step 2?&rdquo; </span>Checking the evidence before redesigning registration</h1>
+          <p class="reveal">Analytics said prospective students were dropping out of AAT's registration journey, especially on mobile. Before designing anything, I wanted to know if that was true. Following that question led me to tracking that couldn't be trusted, a field I nearly removed, and a prioritised plan the team could build on.</p>
+          <dl class="qa-meta reveal">
+            <div><dt>Role</dt><dd>UX designer</dd></div>
+            <div><dt>With</dt><dd>Fresh Egg, subject experts, EPA team</dd></div>
+            <div><dt>Status</dt><dd>Phase one &middot; nothing live yet</dd></div>
+          </dl>
+        </div>
+        <aside class="panel five-q reveal" aria-labelledby="five-title">
+          <h2 class="eyebrow" id="five-title">Five questions, five answers</h2>
+          <ol>
+            <li><p class="five-q__q"><b>Q1</b>Why are people leaving at Step 2?</p><p class="five-q__a">&rarr; First, I had to check the numbers.</p></li>
+            <li><p class="five-q__q"><b>Q2</b>Can we trust the funnel?</p><p class="five-q__a">&rarr; Only partly. Events fired twice and two steps weren&rsquo;t tracked.</p></li>
+            <li><p class="five-q__q"><b>Q3</b>Who can tell us why?</p><p class="five-q__a">&rarr; Fresh Egg, subject experts and the EPA team.</p></li>
+            <li><p class="five-q__q"><b>Q4</b>Should we remove the ULN field?</p><p class="five-q__a five-q__a--turn">&rarr; No. Keep it, and explain it.</p></li>
+            <li><p class="five-q__q"><b>Q5</b>What do we do first?</p><p class="five-q__a">&rarr; Fix the tracking. Then the opportunities, in order.</p></li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <div class="strip draw" aria-hidden="true"></div>
+
+    <section class="qa-band" aria-labelledby="q1">
+      <div class="wrap qa">
+        <div class="qa__question reveal">
+          <p class="eyebrow">Question 1</p>
+          <h2 class="t-q" id="q1">Why are people leaving at Step 2?</h2>
+          <span class="ochre-mark" aria-hidden="true"></span>
+        </div>
+        <div class="qa__answer">
+          <p class="eyebrow eyebrow--muted reveal">What I found</p>
+          <p class="body-lg reveal">I started with the registration funnel in Google Analytics. Two things stood out: a big drop at Step 2 on mobile, and errors when people tried to create an account.</p>
+          <p class="body-lg reveal">Step 2, &ldquo;How are you studying?&rdquo; (Study method in GA), had the biggest steady drop in the journey. On mobile, about a third of people (33%) left there, compared with 5 to 6% on desktop. More than three quarters of everyone we lost at Step 2 was on a phone, and it was the same story a year earlier (35% on mobile). This wasn&rsquo;t a blip.</p>
+          <p class="body-lg reveal">My first question was simple: why are people leaving there? Answering it properly took me somewhere I didn't expect.</p>
+          <figure class="reveal wire-fig"><img class="shot shot--wide" src="images/sr-ga-funnel.png" width="978" height="462" loading="lazy" alt="Google Analytics registration funnel, 1 August to 31 October 2026, with user counts hidden. Six bars step down from Registration to Payment. Drop-off at each step: 8.90% at Registration, 12.92% at Basket, 15.34% at Study method (Step 2), 0.49% at Supporting info.">
+            <figcaption class="wire-fig__note" style="max-width:none">The GA funnel I started from, 1 August to 31 October 2026. User counts hidden. Study method is Step 2, the biggest drop.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="qa-band qa--surface" aria-labelledby="q2">
+      <div class="wrap qa">
+        <div class="qa__question reveal">
+          <p class="eyebrow">Question 2</p>
+          <h2 class="t-q" id="q2">Can we trust the funnel?</h2>
+          <span class="ochre-mark" aria-hidden="true"></span>
+        </div>
+        <div class="qa__answer">
+          <p class="eyebrow eyebrow--muted reveal">What I found</p>
+          <p class="qa__big reveal">Only partly.</p>
+          <p class="body-lg reveal">Two steps, Create an account and Step 1, weren't tracked at all, so the funnel had a hole right where people were leaving after the Basket. Some events were firing twice, last year's Basket figure turned out to be broken tracking, and &ldquo;Payment&rdquo; only meant reaching the payment page. Nothing told us whether someone actually paid.</p>
+          <figure class="funnel theme-dark reveal" aria-labelledby="funnel-title" aria-describedby="funnel-cap" data-stagger>
+            <p class="eyebrow" id="funnel-title">The funnel, with its gaps</p>
+            <div class="funnel__row"><span class="funnel__label">Registration<span class="funnel__sub">Register with us</span></span><div class="funnel__track"><span class="funnel__bar reveal-bar" style="--w:100%"></span><span class="funnel__text funnel__text--on" style="left:14px">100% &middot; 8.9% leave</span></div></div>
+            <div class="funnel__row"><span class="funnel__label">Basket</span><div class="funnel__track"><span class="funnel__bar reveal-bar" style="--w:91.1%"></span><span class="funnel__text funnel__text--on" style="left:14px">91.1% &middot; 12.92% leave</span></div></div>
+            <div class="funnel__row"><span class="funnel__label funnel__label--off">Create an account</span><div class="funnel__track"><span class="funnel__bar funnel__bar--ghost" style="--w:91.1%"></span><span class="funnel__text" style="left:14px">Not tracked</span></div></div>
+            <div class="funnel__row"><span class="funnel__label funnel__label--off">Step 1</span><div class="funnel__track"><span class="funnel__bar funnel__bar--ghost" style="--w:91.1%"></span><span class="funnel__text" style="left:14px">Not tracked</span></div></div>
+            <div class="funnel__row funnel__row--gap"><span class="funnel__label">Study method<span class="funnel__sub">Step 2</span></span><div class="funnel__track"><span class="funnel__bar reveal-bar" style="--w:79.3%"></span><span class="funnel__text funnel__text--on" style="left:14px">79.3% &middot; 15.34% leave</span><span class="funnel__drop" style="--l:67.2%;--w:12.1%"></span><span class="funnel__pill">1 in 3 on mobile leave here</span></div></div>
+            <div class="funnel__row"><span class="funnel__label">Supporting info<span class="funnel__sub">Step 3</span></span><div class="funnel__track"><span class="funnel__bar funnel__bar--soft reveal-bar" style="--w:67.2%"></span><span class="funnel__text funnel__text--on" style="left:14px">67.2% &middot; 0.49% leave</span></div></div>
+            <div class="funnel__row"><span class="funnel__label">Declaration<span class="funnel__sub">Step 4</span></span><div class="funnel__track"><span class="funnel__bar funnel__bar--soft reveal-bar" style="--w:66.8%"></span><span class="funnel__text funnel__text--on" style="left:14px">66.8%</span></div></div>
+            <div class="funnel__row"><span class="funnel__label">Payment<span class="funnel__sub">Step 5</span></span><div class="funnel__track"><span class="funnel__bar funnel__bar--soft reveal-bar" style="--w:66.6%"></span><span class="funnel__text funnel__text--on" style="left:14px">66.6%</span></div></div>
+            <figcaption class="funnel__note" id="funnel-cap">Share of prospects who reached each step of the GA funnel, 1 August to 31 October 2026, and how many left before the next one. Create an account and Step 1 sit between the Basket and Study method but aren&rsquo;t funnel steps, so the 12.92% who leave after the Basket can&rsquo;t be pinned to either. Payment means reaching the payment page, not paying.</figcaption>
+          </figure>
+          <p class="body-lg reveal">If we redesigned now, we'd have no reliable way to tell whether the new version was better. So I went to Fresh Egg, then raised tickets to remove the duplicate events, add the two missing steps and add an event for a completed payment.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Q3: evidence board (dark band) ===== -->
+    <section class="band-dark theme-dark" aria-labelledby="board-title">
+      <div class="wrap board-section">
+        <div class="reveal">
+          <p class="eyebrow">Question 3 &middot; Who can tell us why?</p>
+          <h2 class="board-section__title" id="board-title">What I found, who I asked, and what it led to</h2>
+          <p class="body-lg board-section__intro">The data told me where to look, but not why. So I followed each question to whoever could answer it.</p>
+        </div>
+        <!-- Each note below is a "post-it". Edit the text inside; position and tilt are in the style attribute. -->
+        <div class="board">
+          <svg class="board__threads" viewBox="0 0 1296 600" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M156 30 Q338 124 520 126" pathLength="1"/>
+            <path d="M157 220 Q338 219 520 126" pathLength="1"/>
+            <path d="M160 396 Q340 307 520 126" pathLength="1"/>
+            <path d="M156 30 Q338 239 520 356" pathLength="1"/>
+            <path d="M520 356 Q690 342 860 236" pathLength="1"/>
+            <path d="M860 236 Q1008 194 1156 60" pathLength="1"/>
+            <path d="M520 126 Q838 299 1156 380" pathLength="1"/>
+          </svg>
+          <ul class="board__list" data-stagger>
+            <li class="reveal postit" style="left:2.82%;top:30px;--tilt:1.2deg"><p class="eyebrow">Exhibit A</p><p class="label">GA funnel</p><p>A big drop at Step 2 on mobile, and errors when creating an account.</p></li>
+            <li class="reveal postit" style="left:2.85%;top:220px;--tilt:1.2deg"><p class="eyebrow">Exhibit B</p><p class="label">Duplicate events</p><p>Some events fired twice, inflating the numbers.</p></li>
+            <li class="reveal postit" style="left:3.09%;top:396px;--tilt:-1deg"><p class="eyebrow">Exhibit C</p><p class="label">Two steps not tracked</p><p>Create an account and Step 1 were missing, so the funnel had a gap in the middle.</p></li>
+            <li class="reveal postit" style="left:30.86%;top:126px;--tilt:-1deg"><p class="eyebrow eyebrow--muted">Asked</p><p class="label">Fresh Egg</p><p>How the tracking was set up, and what was missing or doubled.</p></li>
+            <li class="reveal postit" style="left:30.86%;top:356px;--tilt:-1deg"><p class="eyebrow eyebrow--muted">Asked</p><p class="label">Subject experts</p><p>What the ULN and SCN are used for, and who actually needs them.</p></li>
+            <li class="reveal postit" style="left:57.10%;top:236px;--tilt:-1deg"><p class="eyebrow eyebrow--muted">Asked</p><p class="label">EPA team</p><p>Why we ask for a ULN or SCN, and what happens without it.</p></li>
+            <li class="reveal postit postit--decision" style="left:79.94%;top:60px;--tilt:1.2deg"><p class="eyebrow">Changed my mind</p><p class="label">Keep the ULN field, and explain it</p><p>Removing it would only move the problem further down the line.</p></li>
+            <li class="reveal postit postit--decision" style="left:79.94%;top:380px;--tilt:1.2deg"><p class="eyebrow">Plan</p><p class="label">Fix the tracking first</p><p>Then a prioritised list of opportunities and low-fi concepts.</p></li>
+          </ul>
+        </div>
+        <p class="body-lg board-section__intro reveal" style="margin-top:32px">Alongside the funnel, I walked the journey myself on desktop and mobile, pulled the form error report, and listed every field we ask a prospect for: why we collect it, who uses it, and whether to keep, move or remove it.</p>
+      </div>
+    </section>
+
+    <!-- ===== Q4: the turning point (dark band) ===== -->
+    <section class="band-dark theme-dark" aria-labelledby="turn-title">
+      <div class="wrap turning">
+        <div class="qa__question reveal">
+          <p class="eyebrow">Question 4 &middot; The turning point</p>
+          <h2 class="t-q" id="turn-title">Should we remove the ULN field?</h2>
+        </div>
+        <div class="turning__answer" data-stagger>
+          <p class="turning__big reveal">No. Keep it, and explain it.</p>
+          <p class="body-lg reveal" style="color:var(--color-text-primary)">I went in wanting to remove it. Talking to the EPA team changed that: removing the field wouldn't have removed the problem. It would just have moved it.</p>
+          <div class="reveal"><div class="video-slot" role="img" aria-label="Placeholder for a 60-second video intro (coming soon)">
+            <span class="resist-dots" aria-hidden="true"></span>
+            <div class="video-slot__row" aria-hidden="true">
+              <span class="video-slot__play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="currentColor"/></svg></span>
+              <span>
+                <span class="video-slot__title" style="display:block">Watch the 60-second intro</span>
+                <span class="video-slot__meta">1:00 &middot; captions on &middot; read the transcript</span>
+              </span>
+            </div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="qa-band" aria-labelledby="q4b">
+      <div class="wrap qa">
+        <div class="qa__question reveal">
+          <p class="eyebrow">Question 4, continued</p>
+          <h2 class="t-q" id="q4b">How did I get there?</h2>
+          <span class="ochre-mark" aria-hidden="true"></span>
+        </div>
+        <div class="qa__answer">
+          <p class="body-lg reveal">Part of the journey asks for a Unique Learner Number (ULN) or, in Scotland, a Scottish Candidate Number (SCN). It looked like a sticking point. Most prospects won't know their number off the top of their head, so my first instinct was to recommend taking it out.</p>
+          <p class="body-lg reveal">The evidence pointed the same way. Step 2 was where a third of mobile users left. The page asks for three things at once (provider, ULN and SCN), and if you don&rsquo;t know your provider yet, it tells you to call us. The error &ldquo;Please enter ten numbers&rdquo; came up more than 1,000 times in three months, even though the hint says nine or ten digits and an SCN has nine.</p>
+          <div class="shift reveal">
+            <div class="shift__box shift__box--before">
+              <p class="eyebrow">First instinct</p>
+              <p class="shift__text"><del>Remove the field</del></p>
+            </div>
+            <span class="shift__arrow" aria-hidden="true">&rarr;</span>
+            <div class="shift__box shift__box--after theme-dark">
+              <p class="eyebrow">After the EPA team</p>
+              <p class="shift__text">Keep it and explain it</p>
+            </div>
+          </div>
+          <p class="body-lg reveal">Removing the field wouldn't have removed the problem. It would just have moved it further down the line, to a point where it's harder for them and the team to fix. So my recommendation became: tell people why we ask, where to find their number, and what to do if they don't have one.</p>
+          <p class="body-lg reveal">Here&rsquo;s why it matters. AAT only sends results to a learner&rsquo;s Personal Learning Record from the moment their ULN is added, so anything earlier is lost. It&rsquo;s also used in Department for Education reporting, and it&rsquo;s mandatory for apprentices. For most people it&rsquo;s optional, so it stays optional, with the right check for each number: 10 digits for a ULN, 9 for an SCN.</p>
+          <div class="row row--16 reveal">
+            <figure class="stack wire-fig" style="--stack:8px"><figcaption class="label">Now</figcaption>
+              <img class="shot" src="images/sr-step2-now.png" width="342" height="694" loading="lazy" alt="The current Step 2, How are you studying?, on AAT's site. Three paragraphs of intro text, a training provider question where 'I intend to, but don't know yet' means calling AAT later, then 'Do you have a ULN or SCN?' with a hint saying it's a nine or ten digit number, and two optional fields.">
+              <p class="wire-fig__note">The hint says nine or ten digits, but the error asks for ten. It came up 1,000+ times in three months.</p>
+            </figure>
+            <figure class="stack wire-fig" style="--stack:8px"><figcaption class="label">My low-fi concept</figcaption>
+              <div class="wire" role="img" aria-label="Low-fi concept of Step 2 on mobile: the ULN and SCN stay optional, with a line on why to add it now, an opened 'What is a ULN or SCN?' help panel explaining each number and where to find it, then a 10-digit ULN field and a 9-digit SCN field.">
+                <p class="wire__step">Step 2 of 4</p>
+                <p class="wire__h">How are you studying?</p>
+                <div class="wire__box">
+                  <p class="wire__q">Unique Learner Number (ULN) or Scottish Candidate Number (SCN), optional</p>
+                  <p class="wire__hint">If you have one, add it now so your results go on your learning record from the start.</p>
+                  <p class="wire__q" style="font-size:13px">&#9662; What is a ULN or SCN?</p>
+                  <div class="wire__help"><p><b>ULN:</b> 10 digits, for learners aged 14 and over in England, Wales and Northern Ireland. Your school, college or provider can tell you.</p><p><b>SCN:</b> 9 digits, for learners in Scotland. It&rsquo;s on your Scottish certificate.</p><p>Don&rsquo;t have one? Leave these blank and continue.</p></div>
+                  <p class="wire__hint">ULN, 10 digits</p><div class="wire__input">For example, 1234567890</div>
+                  <p class="wire__hint">SCN, 9 digits (Scotland only)</p><div class="wire__input">For example, 123456789</div>
+                </div>
+                <p class="wire__btn">Continue</p>
+              </div>
+              <p class="wire-fig__note">Why we ask, where to find it, the right length for each, and permission to leave it blank.</p>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="qa-band qa--surface" aria-labelledby="q5">
+      <div class="wrap qa">
+        <div class="qa__question reveal">
+          <p class="eyebrow">Question 5</p>
+          <h2 class="t-q" id="q5">What do we do first?</h2>
+          <span class="ochre-mark" aria-hidden="true"></span>
+        </div>
+        <div class="qa__answer">
+          <p class="qa__mid reveal">Fix the data. Then the rest, in order.</p>
+          <p class="body-lg reveal">I pulled everything together into a list of opportunities and prioritised them. Fixing the tracking went to the top. Without it, nothing else could be measured.</p>
+          <p class="body-lg reveal">I sorted every opportunity by what it would take to change. Copy changes we could make without developers came first. Changes that need development went on the roadmap. Anything we weren&rsquo;t sure about went to the developer check-in. Each one says where it sits in the journey, how many people we lose there, and the evidence behind it.</p>
+          <ol class="priorities reveal" aria-label="Prioritised opportunities">
+            <li class="priority"><span class="priority__num" aria-hidden="true">01</span><div class="priority__text"><h3 class="t-h3">Fix the tracking</h3><p>Remove duplicate events, add the two missing steps</p></div><span class="status-pill theme-dark">In progress</span></li>
+            <li class="priority"><span class="priority__num" aria-hidden="true">02</span><div class="priority__text"><h3 class="t-h3">Make Step 2 clearer on mobile</h3><p>Reword &ldquo;I don&rsquo;t know yet&rdquo; so it doesn&rsquo;t send people to the phone, and cut the three intro paragraphs. No developers needed.</p></div></li>
+            <li class="priority"><span class="priority__num" aria-hidden="true">03</span><div class="priority__text"><h3 class="t-h3">Say what you&rsquo;ll need, up front</h3><p>A &ldquo;Before you start&rdquo; box on the Basket, where 44% of mobile users begin. Card or payment code, provider details, and a ULN or SCN if you have one.</p></div></li>
+            <li class="priority"><span class="priority__num" aria-hidden="true">04</span><div class="priority__text"><h3 class="t-h3">Explain the ULN and SCN</h3><p>Plain-English help on why we ask and where to find it, with the right check for each number. Needs development.</p></div></li>
+            <li class="priority"><span class="priority__num" aria-hidden="true">05</span><div class="priority__text"><h3 class="t-h3">A shorter, kinder account form</h3><p>About 20 questions sit before Step 1. Inline errors, no &ldquo;confirm email&rdquo;, and contact preferences moved to the end.</p></div></li>
+          </ol>
+          <p class="body-lg reveal">I sketched the top opportunities as low-fi concepts in Figma. I kept them rough on purpose: they're there to show direction and start conversations, not to sign off a design before we have data we trust.</p>
+          <div class="row row--16 reveal">
+            <figure class="stack wire-fig" style="--stack:8px"><figcaption class="label">Create an account, shorter and kinder</figcaption>
+              <div class="wire" role="img" aria-label="Low-fi concept of Create an account: a log in prompt, a one-line privacy note that says you'll need to verify your email, an email field with an inline error 'Enter a full email address, like name@example.com', password rules that tick off as you type, legal name guidance and date of birth as day, month, year. Country, phone and contact preferences have moved later, and confirm email is gone.">
+                <p class="wire__h">Create your MyAAT account</p>
+                <p class="wire__hint">Already have an account? Log in instead</p>
+                <p class="wire__hint">We&rsquo;ll use your information in line with our privacy notice. You&rsquo;ll need to verify your email before you can finish registering.</p>
+                <div><p class="wire__q">Email address</p><div class="wire__input wire__input--error" style="margin-top:6px">jane.smith@</div><p class="wire__error" style="margin-top:6px">Enter a full email address, like name@example.com</p></div>
+                <div><p class="wire__q">Create a password</p><div class="wire__input" style="margin-top:6px">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div><p class="wire__hint" style="margin-top:6px"><span class="wire__ok">&#10003; 8 or more characters &nbsp;&#10003; Upper and lowercase &nbsp;&#10003; A number</span> &nbsp;&#9675; A symbol, such as ! or #</p></div>
+                <p class="wire__hint">Use your full legal name, as it appears on your ID.</p>
+                <div><p class="wire__q">Date of birth</p><div class="wire__input" style="margin-top:6px">Day / Month / Year</div></div>
+                <p class="wire__btn">Create account and continue</p>
+                <p class="wire__note">Moved later: country and phone, contact preferences. Removed: confirm email.</p>
+              </div>
+            </figure>
+            <figure class="stack wire-fig" style="--stack:8px"><figcaption class="label">Next phase idea: a route for each prospect</figcaption>
+              <div class="wire" role="img" aria-label="Low-fi concept for the next phase: Step 2 asks how someone is studying, with options for a training provider, studying on your own, apprentice, or planning to use a provider. Apprentice is selected, which shows a required 10-digit ULN field and a training provider field.">
+                <p class="wire__step">Step 2 of 4</p>
+                <p class="wire__h">How are you studying?</p>
+                <div class="wire__box">
+                  <p class="wire__q">How are you studying for this qualification?</p>
+                  <p>&#9675; With a college or training provider</p>
+                  <p>&#9675; On my own</p>
+                  <p>&#9679; I&rsquo;m an apprentice</p>
+                  <div class="wire__help"><p><b>You&rsquo;re an apprentice</b></p><p>Your ULN is required for apprentices.</p><p class="wire__hint">ULN, 10 digits (required)</p><div class="wire__input">For example, 1234567890</div><p class="wire__hint">Your training provider</p><div class="wire__input">Start typing the name</div></div>
+                  <p>&#9675; I plan to use a provider, but haven&rsquo;t chosen one yet</p>
+                </div>
+                <p class="wire__btn">Continue</p>
+              </div>
+              <p class="wire-fig__note">People studying on their own would get guidance before they pay, and AAT would finally know who is an apprentice.</p>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Where it is now (dark band) ===== -->
+    <section class="band-dark theme-dark" aria-labelledby="now-title">
+      <div class="wrap now">
+        <div class="now__head">
+          <div class="now__left reveal">
+            <p class="eyebrow">Where it is now</p>
+            <h2 class="t-q" id="now-title" style="font-style:italic;font-size:clamp(32px,3.1vw,44px);line-height:1.08">Phase one didn&rsquo;t ship screens. It made the next phase possible.</h2>
+          </div>
+          <div class="now__right">
+            <ul class="done-list reveal">
+              <li><span class="done-list__tick" aria-hidden="true">&check;</span><div><p class="label">Tracking</p><p>Issues found and raised: duplicate events and two missing funnel steps</p></div></li>
+              <li><span class="done-list__tick" aria-hidden="true">&check;</span><div><p class="label">Recommendation</p><p>Changed from removing the ULN/SCN field to keeping and explaining it</p></div></li>
+              <li><span class="done-list__tick" aria-hidden="true">&check;</span><div><p class="label">Plan</p><p>A prioritised list of opportunities, with low-fi concepts for the top ones</p></div></li>
+            </ul>
+            <p class="reveal">The tracking tickets are in. The duplicate events fix has been found, using Fresh Egg&rsquo;s brief, and the two missing steps are waiting on Fresh Egg to confirm theirs. Once both are live, I&rsquo;ll pull the funnel again and check our figures still hold.</p>
+            <p class="reveal">We'd planned a walkthrough of the journey, but I moved it to the next phase so it happens once the tracking is fixed. That way we can compare what we see against a baseline we actually trust.</p>
+          </div>
+        </div>
+        <h3 class="eyebrow reveal" style="margin-top:40px">What I&rsquo;d measure next</h3>
+        <div class="measures-4" data-stagger>
+          <div class="measure-note reveal" style="--tilt:1deg"><p class="measure__num">66.6%</p><p class="label">Step completion</p><p>Reach the payment page today. Next: every step, from Create an account to a completed payment</p></div>
+          <div class="measure-note reveal" style="--tilt:-1deg"><p class="measure__num">33%</p><p class="label">Step 2 on mobile</p><p>Leave at Step 2 on mobile today, against 5 to 6% on desktop</p></div>
+          <div class="measure-note reveal" style="--tilt:-1deg"><p class="measure__num" aria-hidden="true">&mdash;</p><p class="label">Account errors</p><p>How many, and which come up most. Email and password rules lead today</p></div>
+          <div class="measure-note reveal" style="--tilt:1deg"><p class="measure__num">1,000+</p><p class="label">ULN/SCN errors</p><p>&ldquo;Please enter ten numbers&rdquo; in three months. Errors and support queries, before and after the explanation</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== What I learned ===== -->
+    <section class="wrap lessons-section" aria-labelledby="learned-title">
+      <h2 class="eyebrow reveal" id="learned-title">What I learned</h2>
+      <div class="lessons" data-stagger>
+        <div class="lesson reveal"><span class="ochre-mark" aria-hidden="true"></span><h3>Check the evidence before you trust it.</h3><p>Checking the tracking first was slower, but the next phase will start from numbers we can trust, and any change can actually be measured.</p></div>
+        <div class="lesson reveal"><span class="ochre-mark" aria-hidden="true"></span><h3>Check what&rsquo;s measured in week one.</h3><p>Impact is hard to prove when the tracking isn't there. Next time I'd check before anyone agrees what success looks like.</p></div>
+        <div class="lesson reveal"><span class="ochre-mark" aria-hidden="true"></span><h3>Friction might be doing a job.</h3><p>A field that looks like friction might be doing a job I can't see. Asking the people who own the &lsquo;why&rsquo; is part of the design work.</p></div>
+      </div>
+      <div class="gap-note reveal"><p>One more lesson, if you have one</p></div>
+    </section>
+
+    <!-- ===== Next case study ===== -->
+    <div class="wrap next-wrap">
+      <a class="next theme-dark reveal" href="commercial-journey.html">
+        <span>
+          <span class="eyebrow" style="display:block">Next case study</span>
+          <span class="next__title" style="display:block">Selling courses to people, not products</span>
+        </span>
+        <span class="next__go">Read it &rarr;</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- ===== Footer (always dark) ===== -->
+  <footer class="site-footer theme-dark" id="contact">
+    <div class="strip draw" aria-hidden="true"></div>
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__top">
+        <div class="site-footer__contact">
+          <h2 class="t-h2">Let's talk</h2>
+          <p>I'm open to UX strategy roles in London and remote. The quickest way to reach me is LinkedIn or email.</p>
+        </div>
+        <ul class="site-footer__links">
+          <li><a class="is-accent" href="https://www.linkedin.com/in/tbascombe">LinkedIn</a></li>
+          <li><a class="is-accent" href="mailto:tanhya.bascombe@gmail.com">Email me</a></li>
+          <li><a href="images/Tanhya_Bascombe_CV.pdf">Download CV (PDF)</a></li>
+          <li><a href="#top">Back to top</a></li>
+        </ul>
+      </div>
+      <hr class="site-footer__divider">
+      <p class="site-footer__small">&copy; <span data-year>2026</span> Tanhya Bascombe &middot; Designed in Figma, built in code</p>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

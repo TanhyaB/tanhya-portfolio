@@ -1054,3 +1054,8 @@ a:hover { color: var(--color-text-primary); }
 .linkmap__wrong { text-decoration: line-through; text-decoration-color: var(--color-decor-earth); text-decoration-thickness: 2px; }
 .linkmap-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 28px 24px; }
 @media (max-width: 860px) { .linkmap-pair { grid-template-columns: 1fr; } }
+
+/* Side routes under the after journey */
+.journey__also { list-style: none; padding: 0; margin: 4px 0 14px; display: grid; gap: 6px; color: var(--color-text-muted); }
+.journey__also li::before { content: "\21B3"; margin-right: 8px; color: var(--color-decor-gold); }
+.journey__also b { color: var(--color-text-primary); font-weight: 600; }

@@ -749,7 +749,7 @@ a:hover { color: var(--color-text-primary); }
 .funnel { border-radius: 14px; padding: 30px 28px 24px; background: var(--color-bg-media); }
 .funnel > * + * { margin-top: 14px; }
 .funnel__row { display: flex; align-items: center; gap: 16px; }
-.funnel__row--gap { padding-top: 18px; }
+.funnel__row--gap { padding-top: 26px; }
 .funnel__label { flex: none; width: 170px; font-weight: 600; font-size: 16px; line-height: 1.3; color: var(--color-text-primary); }
 .funnel__label--off { color: var(--color-text-muted); }
 .funnel__track { position: relative; flex: 1 1 auto; max-width: 456px; height: 44px; }
@@ -759,7 +759,7 @@ a:hover { color: var(--color-text-primary); }
 .funnel__drop { position: absolute; top: 0; height: 44px; border-radius: 6px; background: var(--color-decor-earth); left: var(--l); width: var(--w); }
 .funnel__text { position: absolute; top: 50%; transform: translateY(-50%); font-size: 15px; line-height: 1.5; color: var(--color-text-muted); white-space: nowrap; }
 .funnel__text--strong { font-weight: 600; font-size: 16px; color: #f4ecdf; }
-.funnel__pill { position: absolute; left: 8px; top: -16px; padding: 4px 10px; border-radius: 999px; background: #f4ecdf; color: #121829; font-size: 15px; line-height: 1.5; white-space: nowrap; }
+.funnel__pill { position: absolute; left: 8px; top: -24px; padding: 4px 10px; border-radius: 999px; background: #f4ecdf; color: #121829; font-size: 15px; line-height: 1.5; white-space: nowrap; }
 .funnel__note { font-size: 15px; color: var(--color-text-muted); }
 
 /* Evidence board with post-its */
@@ -1026,3 +1026,4 @@ a:hover { color: var(--color-text-primary); }
 .wire-fig__note { font-size: 14px; color: var(--color-text-muted); margin-top: 12px; max-width: 380px; }
 .shot { display: block; width: 100%; max-width: 380px; height: auto; border-radius: 14px; border: 1.5px solid #c9c2b5; background: #fff; box-shadow: 0 10px 24px rgba(18,24,41,.10); }
 .shot--wide { max-width: 100%; }
+.funnel__sub { display: block; font-weight: 400; font-size: 13px; color: var(--color-text-muted); }

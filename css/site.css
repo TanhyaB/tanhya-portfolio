@@ -1059,3 +1059,10 @@ a:hover { color: var(--color-text-primary); }
 .journey__also { list-style: none; padding: 0; margin: 4px 0 14px; display: grid; gap: 6px; color: var(--color-text-muted); }
 .journey__also li::before { content: "\21B3"; margin-right: 8px; color: var(--color-decor-gold); }
 .journey__also b { color: var(--color-text-primary); font-weight: 600; }
+
+/* Before/after routes: a shared start, then labelled routes */
+.routes { display: grid; gap: 4px; margin: 0 0 14px; padding-left: 22px; border-left: 2px solid var(--color-border-default); }
+.steps--after + .routes { border-left-color: var(--color-decor-gold); }
+.route__label { margin: 8px 0 0; font-size: 14px; font-weight: 600; color: var(--color-text-muted); }
+.route .steps { margin: 8px 0; }
+.route--faint .step { color: var(--color-text-muted); border-style: dotted; font-weight: 500; }

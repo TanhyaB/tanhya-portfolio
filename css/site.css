@@ -474,9 +474,18 @@ a:hover { color: var(--color-text-primary); }
 }
 .arch img { width: 100%; height: 100%; object-fit: cover; }
 .arch { position: relative; }
-.arch--pattern { background: #141414; }
-.arch--pattern img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-[data-theme="dark"] .arch--pattern { box-shadow: 0 0 0 1px var(--color-border-default); }
+.hero-thread { flex: none; width: 520px; height: 380px; padding-bottom: 72px; box-sizing: content-box; }
+.hero-thread svg { width: 100%; height: 100%; overflow: visible; }
+.hero-thread__line { fill: none; stroke: var(--color-text-link); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.hero-thread__pt { fill: var(--color-text-primary); }
+.hero-thread__pt--end { fill: var(--color-decor-gold); }
+/* Draws once on load, then the last point pulses gently */
+.js .hero-thread__line { stroke-dashoffset: 1; animation: thread-draw 3s var(--ease-in-out) .3s forwards; }
+.js .hero-thread__pt { opacity: 0; animation: thread-pop 400ms var(--ease-out) calc(var(--d) + .3s) forwards; transform-box: fill-box; transform-origin: center; }
+.js .hero-thread__pt--end { animation: thread-pop 400ms var(--ease-out) calc(var(--d) + .3s) forwards, thread-pulse 3s ease-in-out 3.6s infinite; }
+@keyframes thread-draw { to { stroke-dashoffset: 0; } }
+@keyframes thread-pop { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
+@keyframes thread-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.3); } }
 
 .work { padding-top: 64px; padding-bottom: 80px; }
 .work__heading {
@@ -857,6 +866,8 @@ a:hover { color: var(--color-text-primary); }
   .js .reveal { transform: none; transition: opacity 150ms linear; }
   .js .strip.draw { clip-path: none; transition: none; }
   .js .funnel__bar.reveal-bar { transform: none; transition: none; }
+  .js .hero-thread__line { animation: none; stroke-dashoffset: 0; }
+  .js .hero-thread__pt, .js .hero-thread__pt--end { animation: none; opacity: 1; }
   .card, .next, .video-slot__play, .theme-switch__knob { transition: none; }
   .card:hover, .card:focus-within, .next:hover, .next:focus-visible { transform: none; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
@@ -876,6 +887,7 @@ a:hover { color: var(--color-text-primary); }
   :root { --gutter: 48px; }
   .home-hero__body { gap: 40px; }
   .arch { width: 300px; height: 380px; }
+  .hero-thread { width: 380px; height: 290px; }
   .cs-hero, .qa-hero { flex-direction: column; gap: 40px; }
   .thread-card, .five-q { width: 100%; max-width: 560px; }
   .about-hero { gap: 48px; }
@@ -922,6 +934,7 @@ a:hover { color: var(--color-text-primary); }
   .resist-dots { display: none; }
   .home-hero__body { flex-direction: column-reverse; align-items: stretch; gap: 24px; padding-top: 4px; }
   .home-hero__intro { padding-bottom: 48px; }
+  .hero-thread { width: 100%; max-width: 420px; height: 220px; padding-bottom: 0; }
   .arch { width: 100%; max-width: 420px; height: 260px; border-radius: 171px 171px 0 0; }
   .strip--thick { height: 8px; }
 

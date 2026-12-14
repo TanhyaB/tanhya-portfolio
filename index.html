@@ -23,7 +23,6 @@
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <span class="resist-dots" aria-hidden="true"></span>
 
   <!-- ===== Header ===== -->
   <header class="site-header">
@@ -60,10 +59,15 @@
           <a class="button button--secondary" href="about.html">About me</a>
         </div>
       </div>
-      <!-- Decorative pattern (weaving strips, mudcloth marks, resist dots). To use your own art instead,
-           swap the src for another file in the images folder. -->
-      <div class="arch arch--pattern reveal">
-        <img src="images/hero-pattern.svg" alt="" width="340" height="420">
+      <!-- The thread: a line that draws itself through a few data points (decorative) -->
+      <div class="hero-thread" aria-hidden="true">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" focusable="false">
+          <path class="hero-thread__line" pathLength="1" d="M10 240 C 80 240, 90 150, 150 160 S 230 230, 280 120 S 360 60, 390 50"/>
+          <circle class="hero-thread__pt" cx="10" cy="240" r="7" style="--d:0s"/>
+          <circle class="hero-thread__pt" cx="150" cy="160" r="7" style="--d:.9s"/>
+          <circle class="hero-thread__pt" cx="280" cy="120" r="7" style="--d:1.7s"/>
+          <circle class="hero-thread__pt hero-thread__pt--end" cx="390" cy="50" r="9" style="--d:2.4s"/>
+        </svg>
       </div>
     </section>
 
